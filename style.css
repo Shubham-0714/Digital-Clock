@@ -1,0 +1,25 @@
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+background: blueviolet;
+}
+
+.clock-container{
+background:rgb(182, 194, 181);
+padding:40px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+margin-bottom:20px;
+}
+
+#clock{
+font-size:50px;
+letter-spacing:3px;
+}
